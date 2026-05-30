@@ -1,0 +1,15 @@
+apscheduler==3.11.1
+pandas==2.3.3
+numpy==2.3.5
+yfinance==0.2.66
+pandas-datareader==0.10.0
+pykrx==1.0.51
+streamlit==1.52.1
+plotly==6.5.0
+python-dotenv==1.2.1
+SQLAlchemy==2.0.44
+requests==2.32.5
+pydantic==2.12.5
+pydantic-settings==2.14.1
+setuptools<81
+feedparser==6.0.12
